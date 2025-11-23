@@ -1,0 +1,14 @@
+# Virtual environment
+kaedms_env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files (large)
+data/*.csv
+*.pkl
+
+# VS Code
+.vscode/
